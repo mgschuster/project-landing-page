@@ -1,1 +1,1 @@
-# project-landing-page
+This project is to showcase my ability to use git, html, css and flexbox
