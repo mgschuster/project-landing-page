@@ -3,10 +3,16 @@ body {
     flex-direction: column;
 }
 
+.first-section {
+    display: flex;
+    flex-direction: column;
+    background-color: lightgray;
+}
+
 .header-container {
     display: flex;
-    align-items: center;
     justify-content: space-between;
+    background-color: lightcoral;
 }
 
 ul {
@@ -19,4 +25,20 @@ ul {
 
 a {
     text-decoration: none;
+}
+
+.secondary-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.signup-container, .secondary-img {
+    background-color: lightblue;
+    padding: 16px;
+}
+
+.secondary-img {
+    display: flex;
+    align-items: center;
 }
