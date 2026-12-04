@@ -13,6 +13,9 @@ body {
     display: flex;
     justify-content: space-between;
     background-color: lightcoral;
+    margin: 0 auto;
+    max-width: 1000px;
+    width: 80%;
 }
 
 ul {
@@ -29,8 +32,10 @@ a {
 
 .secondary-container {
     display: flex;
-    justify-content: center;
-    gap: 20px;
+    justify-content: space-between;
+    margin: 50px auto;
+    max-width: 1000px;
+    width: 80%;
 }
 
 .signup-container, .secondary-img {
