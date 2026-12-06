@@ -7,6 +7,7 @@ body {
     display: flex;
     flex-direction: column;
     background-color: lightgray;
+    flex: 1;
 }
 
 .header-container {
@@ -42,9 +43,53 @@ a {
 .signup-container, .secondary-img {
     background-color: lightblue;
     padding: 16px;
+    width: 400px;
+    height: 150px;
+}
+
+.signup-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+button {
+    width: 150px;
 }
 
 .secondary-img {
     display: flex;
     align-items: center;
+    justify-content: center;
+}
+
+.second-section {
+    display: flex;
+    flex-direction: column;
+    background-color: lightgreen;
+}
+
+.second-sec-title {
+    display: flex;
+    justify-content: center;
+    font-size: 36px;
+    font-weight: 900;
+    margin-top: 52px;
+}
+
+.img-container {
+    display: flex;
+    justify-content: space-evenly;
+    margin: 50px auto;
+    gap: 52px;
+}
+
+img {
+    width: 150px;
+    height: 150px;
+}
+
+.img-text {
+    max-width: 150px;
+    text-align: center;
 }
