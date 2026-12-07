@@ -93,3 +93,30 @@ img {
     max-width: 150px;
     text-align: center;
 }
+
+.third-section {
+    display: flex;
+    flex-direction: column;
+    background-color: #E5E7EB;
+    padding: 52px;
+    align-items: center;
+}
+
+.quote-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 1000px;
+}
+
+.quote {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+    max-width: 1000px;
+}
+
+.quoter {
+    align-self: flex-end;
+}
