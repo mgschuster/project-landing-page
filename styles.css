@@ -7,17 +7,23 @@ body {
     display: flex;
     flex-direction: column;
     background-color: lightgray;
-    flex: 1;
+    background-color: #1F2937;
+    color: #F9FAF8;
 }
 
 .header-container {
     display: flex;
     justify-content: space-between;
-    background-color: lightcoral;
     margin: 0 auto;
     max-width: 1000px;
     width: 80%;
     gap: 16px;
+    padding: 12px;
+    align-items: center;
+}
+
+.header-logo {
+    font-size: 24px;
 }
 
 ul {
@@ -30,43 +36,69 @@ ul {
 
 a {
     text-decoration: none;
+    color: #F9FAF8;
 }
 
 .secondary-container {
     display: flex;
     justify-content: space-between;
-    margin: 50px auto;
+    margin: 125px auto;
     max-width: 1000px;
     width: 80%;
+    gap: 16px;
 }
 
 .signup-container, .secondary-img {
-    background-color: lightblue;
-    padding: 16px;
     width: 400px;
-    height: 150px;
+    height: 200px;
+}
+
+.secondary-img img {
+    width: 400px;
+    height: 200px;
+    object-fit: cover;
 }
 
 .signup-container {
     display: flex;
     flex-direction: column;
     justify-content: center;
+    gap: 8px;
+}
+
+.hero-text {
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+
+.hero-secondary {
+    font-size: 18px;
+    color: #E5E7EB;
 }
 
 button {
-    width: 150px;
+    width: 100px;
+    background-color: #3882F6;
+    color: #F9FAF8;
+    font-weight: 300;
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
 }
 
 .secondary-img {
     display: flex;
     align-items: center;
     justify-content: center;
+    background-color: #E5E7EB;
+    color: #1F2937;
 }
 
 .second-section {
     display: flex;
     flex-direction: column;
-    background-color: lightgreen;
 }
 
 .second-sec-title {
@@ -84,7 +116,7 @@ button {
     gap: 52px;
 }
 
-img {
+.info img {
     width: 150px;
     height: 150px;
 }
@@ -98,7 +130,7 @@ img {
     display: flex;
     flex-direction: column;
     background-color: #E5E7EB;
-    padding: 52px;
+    padding: 100px;
     align-items: center;
 }
 
@@ -119,4 +151,38 @@ img {
 
 .quoter {
     align-self: flex-end;
+}
+
+.fourth-section {
+    display: flex;
+    justify-content: space-between;
+    margin: 100px auto;
+    background-color: #3882F6;
+    align-items: center;
+    max-width: 1500px;
+    color: #F9FAF8;
+    border-radius: 8px;
+}
+
+.fourth-left, .fourth-right {
+    padding: 52px;
+}
+
+.fourth-title {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.fourth-right button {
+    border: 1px solid #F9FAF8;
+}
+
+.fifth-section {
+    display: flex;
+    background-color: #1F2937;
+    color: #F9FAF8;
+    padding-top: 26px;
+    padding-bottom: 26px;
+    justify-content: center;
+    align-items: center;
 }
